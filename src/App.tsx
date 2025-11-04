@@ -1,14 +1,18 @@
-import { Component } from "./components/example-chart"
+import MainLayout from "./layout/MainLayout";
+import Dashboard from "./components/Dashboard";
 
 function App() {
   return (
-    <div className="border-2 border-black h-screen flex items-center justify-center">
-      <div className=" h-[500px] w-[800px] ">
-
-      <Component/>
-      </div>
-    </div>
-  )
+    <MainLayout
+      title="Dashboard 01"
+      breadcrumbs={[
+        { label: "Home" },
+        { label: "Saas Dashboard", active: true },
+      ]}
+    >
+      <Dashboard />
+    </MainLayout>
+  );
 }
 
-export default App
+export default App;
