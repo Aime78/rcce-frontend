@@ -1,11 +1,12 @@
-import { Button } from "@/components/ui/button"
+import MainLayout from "./layout/MainLayout";
+import Dashboard from "./components/Dashboard";
 
 function App() {
   return (
-    <div className="flex min-h-svh flex-col items-center justify-center">
-      <Button>Click me</Button>
-    </div>
-  )
+    <MainLayout>
+      <Dashboard />
+    </MainLayout>
+  );
 }
 
-export default App
+export default App;
