@@ -3,13 +3,7 @@ import Dashboard from "./components/Dashboard";
 
 function App() {
   return (
-    <MainLayout
-      title="Dashboard 01"
-      breadcrumbs={[
-        { label: "Home" },
-        { label: "Saas Dashboard", active: true },
-      ]}
-    >
+    <MainLayout>
       <Dashboard />
     </MainLayout>
   );

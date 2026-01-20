@@ -4,14 +4,10 @@ import Sidebar from "./Sidebar";
 
 interface MainLayoutProps {
   children: ReactNode;
-  title?: string;
-  breadcrumbs?: { label: string; active?: boolean }[];
 }
 
 export default function MainLayout({
   children,
-  title = "Dashboard 01",
-  breadcrumbs = [{ label: "Home" }, { label: "Saas Dashboard", active: true }],
 }: MainLayoutProps) {
   return (
     <div className="flex h-screen bg-background">
@@ -25,10 +21,10 @@ export default function MainLayout({
 
         {/* Content Area */}
         <main className="flex-1 overflow-y-auto">
-          <div className="p-8">
+          <div>
             <div className="max-w-7xl mx-auto">
               {/* Page Title and Breadcrumbs */}
-              <div className="flex items-center justify-between mb-8">
+              {/* <div className="flex items-center justify-between mb-8">
                 <h1 className="text-3xl font-bold text-foreground">{title}</h1>
                 <nav className="text-sm text-muted-foreground">
                   {breadcrumbs.map((crumb, index) => (
@@ -46,7 +42,7 @@ export default function MainLayout({
                     </span>
                   ))}
                 </nav>
-              </div>
+              </div> */}
 
               {/* Page Content */}
               {children}
