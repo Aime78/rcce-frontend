@@ -1,5 +1,15 @@
 import { useState } from "react";
-import { Home, ChevronDown, ChevronRight, Package } from "lucide-react";
+import {
+  Home,
+  ChevronDown,
+  ChevronRight,
+  Package,
+  BarChart3,
+  FileText,
+  Wrench,
+  Users,
+  Settings,
+} from "lucide-react";
 
 interface MenuItemProps {
   label: string;
@@ -95,8 +105,19 @@ export default function Sidebar() {
 
       {/* Navigation */}
       <nav className="flex-1 p-4">
-        {/* MAIN Section */}
-        <MenuItem label="Dashboard" icon={<Home size={18} />} isActive={true} />
+        {/* Navigation Items */}
+        <div className="space-y-1">
+          <MenuItem
+            label="Dashboard"
+            icon={<Home size={18} />}
+            isActive={true}
+          />
+          <MenuItem label="Analytics" icon={<BarChart3 size={18} />} />
+          <MenuItem label="Submissions" icon={<FileText size={18} />} />
+          <MenuItem label="Tools" icon={<Wrench size={18} />} />
+          <MenuItem label="Users" icon={<Users size={18} />} />
+          <MenuItem label="Settings" icon={<Settings size={18} />} />
+        </div>
         {/* <MenuSection title="MAIN">
         </MenuSection> */}
       </nav>
